@@ -3,7 +3,7 @@ import {setTimeout as wait} from 'node:timers/promises';
 
 export const today = () => new Date().toISOString().slice(0,10);
 const AGENT = 'light-documents-check/1.0';
-/** One polite client per maker: one request at a time, with the pause its site asks for. */
+/** One polite client per manufacturer: one request at a time, with the pause its site asks for. */
 export function site({delay = 300} = {}) {
   let last = 0;
   return async function get(url, {headers = {}, method = 'GET'} = {}) {

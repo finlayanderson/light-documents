@@ -1,4 +1,4 @@
-name: Check the makers' sites
+name: Check the manufacturers' sites
 on:
   schedule:
     - cron: '17 5 * * 1' # Mondays, 05:17 UTC
@@ -31,16 +31,16 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           node approve.mjs --dates
           node --test
-          if ! git diff --quiet; then git commit -am 'Checked the makers’ sites' && git push origin HEAD:main; fi
+          if ! git diff --quiet; then git commit -am 'Checked the manufacturers’ sites' && git push origin HEAD:main; fi
       - name: Propose the changes
         run: |
           if [ "$(node -p "require('./proposed.json').changes.length")" = 0 ]; then echo 'Nothing changed.'; exit 0; fi
           git switch -C "$BRANCH"
           node approve.mjs
           node --test
-          git commit -am 'Changes on the makers’ sites'
+          git commit -am 'Changes on the manufacturers’ sites'
           git push --force origin "$BRANCH"
-          { echo 'Merging this puts these changes in the list. To keep one out, see "Refusing a change" in the README.'; echo; echo '~~~~'; head -c 50000 report.txt; echo; echo '~~~~'; } > body.md
+          { echo 'Merging this puts these changes in the list. To keep one out, see "The weekly check" in the README.'; echo; echo '~~~~'; head -c 50000 report.txt; echo; echo '~~~~'; } > body.md
           number=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
           if [ -n "$number" ]; then gh pr edit "$number" --body-file body.md
           elif ! gh pr create --head "$BRANCH" --base main --title 'New documents and firmware to approve' --body-file body.md; then

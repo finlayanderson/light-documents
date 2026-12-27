@@ -8,7 +8,7 @@ export function validate({schemaVersion,updatedAt,makers,documents}, lights) {
   const known = new Set(lights.map(light => light.id)), ids = new Set();
   ok(schemaVersion === 1,'format'); ok(day(updatedAt),'updated date');
   for (const {manufacturerId:id,page,checkedAt,install} of makers) {
-    ok(text(id,100) && https(page) && day(checkedAt),`maker ${id}`);
+    ok(text(id,100) && https(page) && day(checkedAt),`manufacturer ${id}`);
     if (install !== undefined) ok(text(install.text,1000) && https(install.page),`${id} install`);
   }
   for (const item of documents) {

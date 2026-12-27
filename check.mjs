@@ -1,5 +1,5 @@
-// Reads the makers' sites and proposes changes to the approved list. Changes nothing but proposed.json.
-// node check.mjs [maker ...]
+// Reads the manufacturers' sites and proposes changes to the approved list. Changes nothing but proposed.json.
+// node check.mjs [manufacturer ...]
 import fs from 'node:fs/promises';
 import {compareVersions,extensionOf,fingerprint,site,today} from './common.mjs';
 import {held,lights,proposedPath,readCatalogue,readJson} from './catalogue.mjs';
@@ -14,9 +14,9 @@ import nanlux from './makers/nanlux.mjs';
 
 const makers = [astera,creamsource,etc,fiilex,litegear,litepanels,nanlux,...byHand], names = process.argv.slice(2);
 const wrong = names.filter(name => !makers.some(maker => maker.id === name));
-if (wrong.length) throw Error(`Unknown maker: ${wrong.join(', ')}. Choose from ${makers.map(maker => maker.id).join(', ')}.`);
+if (wrong.length) throw Error(`Unknown manufacturer: ${wrong.join(', ')}. Choose from ${makers.map(maker => maker.id).join(', ')}.`);
 const catalogue = await readCatalogue(), previous = await readJson(proposedPath);
-// A file read before is read again only when the maker's site reports another size for it.
+// A file read before is read again only when the manufacturer's site reports another size for it.
 const known = new Map();
 for (const item of [...previous?.changes?.flatMap(change => change.to ? [change.to] : []) ?? [],...catalogue.documents]) if (item.file?.sha256) known.set(item.file.url,item.file);
 
@@ -50,7 +50,7 @@ for (const [index,result] of (await Promise.allSettled(chosen.map(look))).entrie
     if (held[item.id]) continue;
     const old = own.find(entry => entry.id === item.id);
     if (!old) changes.push({change:'new',id:item.id,to:item});
-    // A withdrawn entry stays withdrawn until the maker lists something else.
+    // A withdrawn entry stays withdrawn until the manufacturer lists something else.
     else if (!same({...old,withdrawn:undefined},{...item,withdrawn:undefined})) changes.push({change:compareVersions(item.version,old.version) < 0 ? 'OLDER VERSION' : 'changed',id:item.id,from:old,to:item});
   }
   for (const old of own) if (!held[old.id] && !documents.some(item => item.id === old.id)) changes.push({change:'gone',id:old.id,from:old,to:null});

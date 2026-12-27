@@ -1,7 +1,7 @@
 // Accepts proposed changes into catalogue.json.
 // node approve.mjs            everything proposed
 // node approve.mjs <id> ...   some of it
-// node approve.mjs --dates    only the day of the check, for makers with nothing to approve
+// node approve.mjs --dates    only the day of the check, for manufacturers with nothing to approve
 import {today} from './common.mjs';
 import {makerOf,proposedPath,readCatalogue,readJson,writeCatalogue} from './catalogue.mjs';
 
@@ -15,7 +15,7 @@ for (const {id,from,to} of accepted) {
   if (now !== JSON.stringify(from ?? null) && now !== JSON.stringify(to)) throw Error(`${id} changed since the check. Run check.mjs again.`);
   if (to) documents.set(id,to); else documents.delete(id);
 }
-// A maker with something still to approve keeps its old date, so nobody takes its entries for current.
+// A manufacturer with something still to approve keeps its old date, so nobody takes its entries for current.
 for (const maker of proposed.makers) if (!left.has(maker.manufacturerId)) makers.set(maker.manufacturerId,maker);
 await writeCatalogue({schemaVersion:1,updatedAt:today(),makers:[...makers.values()],documents:[...documents.values()]});
 console.log(`Accepted ${accepted.length} of ${proposed.changes.length} changes. The list holds ${documents.size} documents.`);
