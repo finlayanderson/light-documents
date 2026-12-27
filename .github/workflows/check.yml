@@ -1,0 +1,56 @@
+name: Check the makers' sites
+on:
+  schedule:
+    - cron: '17 5 * * 1' # Mondays, 05:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['check.mjs', 'common.mjs', 'makers/**', 'lights.json', 'hold.json', '.github/workflows/check.yml']
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: proposed-changes
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+      - name: Read the sites
+        run: |
+          node check.mjs > report.txt
+          cat report.txt
+      - name: Record the day of the check
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node approve.mjs --dates
+          node --test
+          if ! git diff --quiet; then git commit -am 'Checked the makers’ sites' && git push origin HEAD:main; fi
+      - name: Propose the changes
+        run: |
+          if [ "$(node -p "require('./proposed.json').changes.length")" = 0 ]; then echo 'Nothing changed.'; exit 0; fi
+          git switch -C "$BRANCH"
+          node approve.mjs
+          node --test
+          git commit -am 'Changes on the makers’ sites'
+          git push --force origin "$BRANCH"
+          { echo 'Merging this puts these changes in the list. To keep one out, see "Refusing a change" in the README.'; echo; echo '~~~~'; head -c 50000 report.txt; echo; echo '~~~~'; } > body.md
+          number=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then gh pr edit "$number" --body-file body.md
+          elif ! gh pr create --head "$BRANCH" --base main --title 'New documents and firmware to approve' --body-file body.md; then
+            echo '::error::The changes are on the branch proposed-changes, but no pull request could be opened. In Settings › Actions › General, tick "Allow GitHub Actions to create and approve pull requests".'
+            exit 1
+          fi
+      - name: Report sites that could not be read
+        if: always()
+        run: |
+          node -e "
+            const {failed} = JSON.parse(require('fs').readFileSync('proposed.json','utf8'));
+            for (const line of failed) console.log('::error::' + line.replace(/[\r\n%]/g,' '));
+            process.exitCode = failed.length ? 1 : 0;"

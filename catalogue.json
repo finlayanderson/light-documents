@@ -1,0 +1,2340 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27",
+  "makers": [
+    {
+      "manufacturerId": "astera",
+      "page": "https://astera-led.com/downloads/",
+      "install": {
+        "text": "Lights update from the AsteraApp, over the air. There is no file to copy to a USB drive.",
+        "page": "https://update.astera-led.com/firmwares/current/release_notes.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "cineo",
+      "page": "https://cineolighting.com/",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "creamsource",
+      "page": "https://knowledge.creamsource.com/",
+      "install": {
+        "text": "Vortex: copy only the .sfb file to a FAT32 USB drive, insert it and power up; it installs by itself in 1 to 2 minutes. From CreamOS 3.0 it can also be updated from the light’s web page. Micro and SpaceX use Creamsource’s upgrade cable and utility.",
+        "page": "https://knowledge.creamsource.com/updating-creamsource-firmware"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "etc",
+      "page": "https://www.etcconnect.com/Support/",
+      "install": {
+        "text": "Series 3 takes the file from a USB drive, or from ETC’s UpdaterAtor over data. ETC says not to update fixtures with UpdaterAtor 7.0.0: it can erase their firmware.",
+        "page": "https://support.etcconnect.com/ETC/Networking/UpdaterAtor/UpdaterAtor_7.0.0_Fixture_Update_Issue"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "fiilex",
+      "page": "https://www.fiilex.com/products/index.php",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "litegear",
+      "page": "https://kinoflo.com/downloads/",
+      "install": {
+        "text": "Updates go to the LiteDimmer Spectrum dimmer, not the LiteMat. The release notes describe updating from USB. Do not unplug the dimmer or the drive while it runs.",
+        "page": "https://kinoflo.com/downloads/?download-type=firmware-software"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "litepanels",
+      "page": "https://www.litepanels.com/en/downloads/",
+      "install": {
+        "text": "Put the .hex file on a FAT32 USB drive without renaming it, insert it in the Gemini, then Settings › FW Update.",
+        "page": "https://help.litepanels.com/en/gemini-firmware-update-37407.html"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "nanlux",
+      "page": "https://www.nanlux.com/service-product",
+      "install": {
+        "text": "Unzip the file into the top folder of a USB drive. Insert it in the light and choose Firmware Update in the menu. Older models update when switched on with the drive inserted. The light’s manual has the steps.",
+        "page": "https://www.nanlux.com/service-product"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "manufacturerId": "robe",
+      "page": "https://www.robe.cz/support",
+      "install": {
+        "text": "Robe lights update with Robe’s own tools: Robe Uploader for RNS2 lights and Robe Toolkit for RNS3 lights.",
+        "page": "https://www.robe.cz/robe-uploader"
+      },
+      "checkedAt": "2026-12-27"
+    }
+  ],
+  "documents": [
+    {
+      "id": "astera.firmware",
+      "modelIds": [
+        "astera.helios",
+        "astera.hydrapanel",
+        "astera.hyperion",
+        "astera.leofresnel",
+        "astera.luna-b22-classic",
+        "astera.luna-b22-slim",
+        "astera.luna-e27-classic",
+        "astera.luna-e27-slim",
+        "astera.nyx-e27",
+        "astera.pixelbrick",
+        "astera.plutofresnel",
+        "astera.titan"
+      ],
+      "kind": "firmware",
+      "title": "Astera firmware",
+      "version": "5.16.24",
+      "date": "2025-11-03",
+      "file": null,
+      "page": "https://update.astera-led.com/firmwares/current/release_notes.html"
+    },
+    {
+      "id": "astera.helios.dmx",
+      "modelIds": [
+        "astera.helios"
+      ],
+      "kind": "dmx",
+      "title": "Helios Tube DMX profiles",
+      "version": "2",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP2_FP2-BTB_Helios_Tube_DMX_Profiles_V2.pdf",
+        "extension": "pdf",
+        "size": 15193275,
+        "sha256": "7e4bf3b3f895830128c0737aed5df090a8e55bcb562d342a10b48e024c9e8113"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.helios.manual",
+      "modelIds": [
+        "astera.helios"
+      ],
+      "kind": "manual",
+      "title": "Helios Tube manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP2_HeliosTube_Manual_EN_DE.pdf",
+        "extension": "pdf",
+        "size": 1194406,
+        "sha256": "1e8c3a0774eb265ab18e1d92eda6a416bcfd349bba500afa1269ee594aaa14c9"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.helios.manual-btb",
+      "modelIds": [
+        "astera.helios"
+      ],
+      "kind": "manual",
+      "title": "Helios Tube BTB manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP2-BTB_HeliosTube_BTB_Manual_EN_DE_IT_ES_FR_PT.pdf",
+        "extension": "pdf",
+        "size": 4798583,
+        "sha256": "b759b7afe5bc6d98ddd17dd65faf9f817fa428120e9ff9ff9d80889372f6bbe5"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.hydrapanel.dmx",
+      "modelIds": [
+        "astera.hydrapanel"
+      ],
+      "kind": "dmx",
+      "title": "HydraPanel DMX profiles",
+      "version": "2",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP6_HydraPanel_DMX_Profiles_V2.pdf",
+        "extension": "pdf",
+        "size": 11429504,
+        "sha256": "381d20c1b252714926bb367d9e3eeca86b24f51c0744cb4a36b9da7c196fa632"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.hydrapanel.manual",
+      "modelIds": [
+        "astera.hydrapanel"
+      ],
+      "kind": "manual",
+      "title": "HydraPanel manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP6_HydraPanel_Manual_EN_DE_IT_ES_FR_CN.pdf",
+        "extension": "pdf",
+        "size": 11428699,
+        "sha256": "2c57c17a924a9792d1e49c0e6e859ae1a26f081d98f5e13e3ab24dd9c36d0884"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.hyperion.dmx",
+      "modelIds": [
+        "astera.hyperion"
+      ],
+      "kind": "dmx",
+      "title": "Hyperion Tube DMX profiles",
+      "version": "2",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP3_FP3-BTB_Hyperion_Tube_DMX_Profiles_V2.pdf",
+        "extension": "pdf",
+        "size": 43839537,
+        "sha256": "bdaf7d6413dcf61c82fff9397ad373704bfedae0cad8a44629eef50f499f3b48"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.hyperion.manual",
+      "modelIds": [
+        "astera.hyperion"
+      ],
+      "kind": "manual",
+      "title": "Hyperion Tube manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP3_HyperionTube_Manual_EN_DE_IT_ES_FR_CN.pdf",
+        "extension": "pdf",
+        "size": 6954401,
+        "sha256": "bf6930365e4f210026e3daf25b1e493f5dde9c18226fbc1d4c6bd8f4e9b4c001"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.hyperion.manual-btb",
+      "modelIds": [
+        "astera.hyperion"
+      ],
+      "kind": "manual",
+      "title": "Hyperion Tube BTB manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP3-BTB_HyperionTube_BTB_Manual_EN_DE_IT_ES_FR_CN.pdf",
+        "extension": "pdf",
+        "size": 7753982,
+        "sha256": "b8ee4ec8f97d7931169c016bfdea10021233ec74f958eaf69288295951b3a9f2"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.leofresnel.dmx",
+      "modelIds": [
+        "astera.leofresnel"
+      ],
+      "kind": "dmx",
+      "title": "Leo DMX profiles",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://astera-led.com/goto/leofresnel_dmx_profiles/"
+    },
+    {
+      "id": "astera.leofresnel.manual",
+      "modelIds": [
+        "astera.leofresnel"
+      ],
+      "kind": "manual",
+      "title": "Leo manual",
+      "version": "1",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/AF250_LeoFresnel_Manual_EN_DE_IT_ES_FR_CN_148x210_Web_V1.pdf",
+        "extension": "pdf",
+        "size": 37576522,
+        "sha256": "21e6f2282e9c5df2d29d8f71dd961b5c24bfbb49b813bd7c4a6e3b1f7d8ac10d"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.luna-b22-classic.dmx",
+      "modelIds": [
+        "astera.luna-b22-classic",
+        "astera.luna-b22-slim",
+        "astera.luna-e27-classic",
+        "astera.luna-e27-slim"
+      ],
+      "kind": "dmx",
+      "title": "LunaBulb DMX profiles",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://astera-led.com/goto/lunabulb_dmx_profiles/"
+    },
+    {
+      "id": "astera.luna-b22-classic.manual",
+      "modelIds": [
+        "astera.luna-b22-classic",
+        "astera.luna-b22-slim",
+        "astera.luna-e27-classic",
+        "astera.luna-e27-slim"
+      ],
+      "kind": "manual",
+      "title": "LunaBulb manual",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://astera-led.com/goto/lunabulb_manual/"
+    },
+    {
+      "id": "astera.nyx-e27.dmx",
+      "modelIds": [
+        "astera.nyx-e27"
+      ],
+      "kind": "dmx",
+      "title": "NYX Bulb DMX profiles",
+      "version": "5",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP5_NYX_Bulb_DMX_Profiles_V5.pdf",
+        "extension": "pdf",
+        "size": 2605951,
+        "sha256": "86321beee3fad4b526b809852f252d5ccece5fc354dbbe32d487524ae466f337"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.nyx-e27.manual",
+      "modelIds": [
+        "astera.nyx-e27"
+      ],
+      "kind": "manual",
+      "title": "NYX Bulb manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP5_NYX_Bulb_Manual_EN_DE_IT_ES_FR_PT.pdf",
+        "extension": "pdf",
+        "size": 1539093,
+        "sha256": "309dd635a62a2d2684a4b6d2c7027c3869c55cb0cbc3d7e7f9ced927e0ad58ac"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.pixelbrick.dmx",
+      "modelIds": [
+        "astera.pixelbrick"
+      ],
+      "kind": "dmx",
+      "title": "PixelBrick DMX profiles",
+      "version": "5",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/PB15_PixelBrick_DMX_Profiles_V5.pdf",
+        "extension": "pdf",
+        "size": 2605951,
+        "sha256": "86321beee3fad4b526b809852f252d5ccece5fc354dbbe32d487524ae466f337"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.pixelbrick.manual",
+      "modelIds": [
+        "astera.pixelbrick"
+      ],
+      "kind": "manual",
+      "title": "PixelBrick manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/PB15_PixelBrick_Manual_EN_DE_IT_ES_FR_PT.pdf",
+        "extension": "pdf",
+        "size": 5804467,
+        "sha256": "23cfb1206137d5d4dc2e4d8ff18c3315330c0c18b9f2c441314bb17efa0ce2e7"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.plutofresnel.dmx",
+      "modelIds": [
+        "astera.plutofresnel"
+      ],
+      "kind": "dmx",
+      "title": "Pluto DMX profiles",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://astera-led.com/goto/plutofresnel_dmx_profiles/"
+    },
+    {
+      "id": "astera.plutofresnel.manual",
+      "modelIds": [
+        "astera.plutofresnel"
+      ],
+      "kind": "manual",
+      "title": "Pluto manual",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://astera-led.com/goto/plutofresnelmanual/"
+    },
+    {
+      "id": "astera.titan.dmx",
+      "modelIds": [
+        "astera.titan"
+      ],
+      "kind": "dmx",
+      "title": "Titan Tube DMX profiles",
+      "version": "2",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP1_FP1-BTB_Titan_Tube_DMX_Profiles_V2.pdf",
+        "extension": "pdf",
+        "size": 23407886,
+        "sha256": "e546da55ec946cc6992984f92d6ed9e0c355d52b2adff20cdbba8a34be41fb70"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.titan.dmx-reference",
+      "modelIds": [
+        "astera.titan"
+      ],
+      "kind": "dmx",
+      "title": "Titan Tube technical reference manual",
+      "version": "1",
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP1_TitanTube_Technical_Reference_Manual_V1.pdf",
+        "extension": "pdf",
+        "size": 4514947,
+        "sha256": "5cb1cd8df1688f5502b9ceaffc75ce162a5455ae8584eeaf77d3bdf7201f0711"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.titan.manual",
+      "modelIds": [
+        "astera.titan"
+      ],
+      "kind": "manual",
+      "title": "Titan Tube manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP1_TitanTube_Manual_EN_DE_IT_ES_FR_CN.pdf",
+        "extension": "pdf",
+        "size": 6862397,
+        "sha256": "01e72fce2cea341f28720e1e952c181233d2f3c5987504294f1762283000cb59"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "astera.titan.manual-btb",
+      "modelIds": [
+        "astera.titan"
+      ],
+      "kind": "manual",
+      "title": "Titan Tube BTB manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://astera-led.com/wp-content/uploads/FP1-BTB_TitanTube_BTB_Manual_EN_DE_IT_ES_FR_PT.pdf",
+        "extension": "pdf",
+        "size": 4834176,
+        "sha256": "2d956a9563d13f845f0bd1ec2ed5b6c53ae00fd32523fb5f680bc42a7c49b2c1"
+      },
+      "page": "https://astera-led.com/downloads/"
+    },
+    {
+      "id": "creamsource.micro-bender.firmware",
+      "modelIds": [
+        "creamsource.micro-bender"
+      ],
+      "kind": "firmware",
+      "title": "Micro Bender firmware",
+      "version": "6.6",
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/cs_95_MICRO_V66.upg",
+        "extension": "upg",
+        "size": 108840,
+        "sha256": "b84726d664f00a06fb051ab87a2603ba5ec8d7444db73bc4855ab40024d3fbf3"
+      },
+      "page": "https://knowledge.creamsource.com/micro-bender"
+    },
+    {
+      "id": "creamsource.micro-bender.manual",
+      "modelIds": [
+        "creamsource.micro-bender"
+      ],
+      "kind": "manual",
+      "title": "Micro Bender user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/Creamsource-Micro-User-Guide.pdf",
+        "extension": "pdf",
+        "size": 2907691,
+        "sha256": "1b538b9532d4334b62619bc66e4cf879f3c4db481ca8705d3256f4c5403ec656"
+      },
+      "page": "https://knowledge.creamsource.com/micro-user-manual"
+    },
+    {
+      "id": "creamsource.micro-colour.dmx",
+      "modelIds": [
+        "creamsource.micro-colour"
+      ],
+      "kind": "dmx",
+      "title": "Micro Colour DMX tables",
+      "version": "1.2",
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/CS_MicroColor_DMX_V1.2.pdf",
+        "extension": "pdf",
+        "size": 355306,
+        "sha256": "9efd444b2ae4fed297fdf50d1dcf43c267f10ded5a9c2ef4dfdddf6f48721695"
+      },
+      "page": "https://knowledge.creamsource.com/micro-dmx-charts"
+    },
+    {
+      "id": "creamsource.micro-colour.firmware",
+      "modelIds": [
+        "creamsource.micro-colour"
+      ],
+      "kind": "firmware",
+      "title": "Micro Colour firmware",
+      "version": "1.4.1",
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/cs_95_MICRO_COLOUR_V1-4-1.upg",
+        "extension": "upg",
+        "size": 230656,
+        "sha256": "4e6cf8cc98b3f4c7e4f0a38239d58798781dad82250788754faeac42aa6c01a3"
+      },
+      "page": "https://knowledge.creamsource.com/micro-colour-update"
+    },
+    {
+      "id": "creamsource.micro-colour.manual",
+      "modelIds": [
+        "creamsource.micro-colour"
+      ],
+      "kind": "manual",
+      "title": "Micro Colour user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/Creamsource-Micro-Colour-User-Guide.pdf",
+        "extension": "pdf",
+        "size": 3267065,
+        "sha256": "e65f1000e19a751941d31439c15e93f6a54c7a93c5f005f1bb8c301eeb700526"
+      },
+      "page": "https://knowledge.creamsource.com/micro-user-manual"
+    },
+    {
+      "id": "creamsource.spacex.dmx",
+      "modelIds": [
+        "creamsource.spacex"
+      ],
+      "kind": "dmx",
+      "title": "SpaceX DMX tables",
+      "version": "2.0",
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/CS_Sky_SpaceX_DMX_V2.0.pdf",
+        "extension": "pdf",
+        "size": 277180,
+        "sha256": "c9729230883faab06d709fff27e3944397e3e9b51032a0aae818cf97738c410d"
+      },
+      "page": "https://knowledge.creamsource.com/spacex-dmx-tables"
+    },
+    {
+      "id": "creamsource.spacex.firmware",
+      "modelIds": [
+        "creamsource.spacex"
+      ],
+      "kind": "firmware",
+      "title": "SpaceX firmware",
+      "version": "2.6.0",
+      "date": "2021-04-01",
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/cs_150_SKY_SPACEX_V2-6-0.upg",
+        "extension": "upg",
+        "size": 302552,
+        "sha256": "1408483f95d3f29f2b284000dd1c2aa8869c959f8877b2939568c2cb21f93e16"
+      },
+      "page": "https://knowledge.creamsource.com/spacex-version-2.6.0"
+    },
+    {
+      "id": "creamsource.spacex.manual",
+      "modelIds": [
+        "creamsource.spacex"
+      ],
+      "kind": "manual",
+      "title": "SpaceX user manual",
+      "version": "1.1",
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/Creamsource-SpaceX-User-Guide-V1.1.pdf",
+        "extension": "pdf",
+        "size": 7613242,
+        "sha256": "9c6cef0f93077dbc39427185b627c5c9d30c1f3940eb257daaeb6d9422675517"
+      },
+      "page": "https://knowledge.creamsource.com/spacex-user-manual"
+    },
+    {
+      "id": "creamsource.vortex.dmx",
+      "modelIds": [
+        "creamsource.vortex2",
+        "creamsource.vortex2s",
+        "creamsource.vortex4",
+        "creamsource.vortex4s",
+        "creamsource.vortex8",
+        "creamsource.vortex8s",
+        "creamsource.vortex24",
+        "creamsource.vortex24s"
+      ],
+      "kind": "dmx",
+      "title": "Vortex DMX tables",
+      "version": "3.1",
+      "date": null,
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/Vortex%20DMX%20Tabels%20V3.1%20RevB-2.pdf",
+        "extension": "pdf",
+        "size": 4317966,
+        "sha256": "c1208bf0014e392cae8f88055b259ce1fb0fc554b99dc7be402bdd0f34334625"
+      },
+      "page": "https://knowledge.creamsource.com/vortex-dmx-tables"
+    },
+    {
+      "id": "creamsource.vortex.firmware",
+      "modelIds": [
+        "creamsource.vortex2",
+        "creamsource.vortex2s",
+        "creamsource.vortex4",
+        "creamsource.vortex4s",
+        "creamsource.vortex8",
+        "creamsource.vortex8s",
+        "creamsource.vortex24",
+        "creamsource.vortex24s"
+      ],
+      "kind": "firmware",
+      "title": "CreamOS firmware",
+      "version": "3.1.0",
+      "date": "2025-08",
+      "file": {
+        "url": "https://knowledge.creamsource.com/hubfs/vortex_v3.1.0.sfb",
+        "extension": "sfb",
+        "size": 6846660,
+        "sha256": "f6d74146cc6a7375e0b5d58a117ecae5a7ca877d1fc72b56c94eeaf80145e219"
+      },
+      "page": "https://knowledge.creamsource.com/creamos-firmware-v3.1.0"
+    },
+    {
+      "id": "creamsource.vortex.manual",
+      "modelIds": [
+        "creamsource.vortex2",
+        "creamsource.vortex2s",
+        "creamsource.vortex4",
+        "creamsource.vortex4s",
+        "creamsource.vortex8",
+        "creamsource.vortex8s",
+        "creamsource.vortex24",
+        "creamsource.vortex24s"
+      ],
+      "kind": "manual",
+      "title": "Vortex online manual",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://knowledge.creamsource.com/vortex"
+    },
+    {
+      "id": "etc.colorsource-spot.firmware",
+      "modelIds": [
+        "etc.colorsource-spot"
+      ],
+      "kind": "firmware",
+      "title": "ColorSource software history",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://support.etcconnect.com/ETC/Fixtures/ColorSource/Software_and_Programming/ColorSource_Family_Software_Version_History"
+    },
+    {
+      "id": "etc.lustr-2.datasheet",
+      "modelIds": [
+        "etc.lustr-2"
+      ],
+      "kind": "datasheet",
+      "title": "Source Four LED Series 2 datasheet",
+      "version": "R",
+      "date": "2025-01",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737483869",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-2/Documentation.aspx"
+    },
+    {
+      "id": "etc.lustr-2.manual",
+      "modelIds": [
+        "etc.lustr-2"
+      ],
+      "kind": "manual",
+      "title": "Source Four LED Series 2 user manual",
+      "version": "1.8.2",
+      "date": "2024-02",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737510448",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-2/Documentation.aspx"
+    },
+    {
+      "id": "etc.lustr-2.release-notes",
+      "modelIds": [
+        "etc.lustr-2"
+      ],
+      "kind": "release-notes",
+      "title": "Source Four LED Series 2 software release note",
+      "version": "1.8.2",
+      "date": "2022-02",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737510445",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-2/Documentation.aspx"
+    },
+    {
+      "id": "etc.lustr-3.datasheet",
+      "modelIds": [
+        "etc.lustr-3"
+      ],
+      "kind": "datasheet",
+      "title": "Source Four LED Series 3 datasheet",
+      "version": "I",
+      "date": "2024-05",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737506242",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-3/Documentation.aspx"
+    },
+    {
+      "id": "etc.lustr-3.firmware",
+      "modelIds": [
+        "etc.lustr-3"
+      ],
+      "kind": "firmware",
+      "title": "Source Four LED Series 3 software",
+      "version": "1.4.1",
+      "date": "2026-10",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737521927",
+        "extension": "zip",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-3/Software.aspx"
+    },
+    {
+      "id": "etc.lustr-3.manual",
+      "modelIds": [
+        "etc.lustr-3"
+      ],
+      "kind": "manual",
+      "title": "Source Four LED Series 3 user manual",
+      "version": "1.4.0",
+      "date": "2025-11",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737520090",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-3/Documentation.aspx"
+    },
+    {
+      "id": "etc.lustr-3.release-notes",
+      "modelIds": [
+        "etc.lustr-3"
+      ],
+      "kind": "release-notes",
+      "title": "Source Four LED Series 3 software release note",
+      "version": "1.4.1",
+      "date": "2026-04",
+      "file": {
+        "url": "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737521041",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://www.etcconnect.com/Products/Entertainment-Fixtures/Source-Four-LED-Series-3/Documentation.aspx"
+    },
+    {
+      "id": "fiilex.g3-color.datasheet",
+      "modelIds": [
+        "fiilex.g3-color"
+      ],
+      "kind": "datasheet",
+      "title": "G3 COLOR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/G3/DATASHEET%20for%20G3%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1564966,
+        "sha256": "3516ea09250663d97968bc833e6c5b4b405ed9e1fc82a5e0367d5d8dcc0f486b"
+      },
+      "page": "https://www.fiilex.com/products/G3_Color.php"
+    },
+    {
+      "id": "fiilex.g3-color.manual",
+      "modelIds": [
+        "fiilex.g3-color"
+      ],
+      "kind": "manual",
+      "title": "G3 COLOR user guide",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/G3/User%20Guide%20for%20G3%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1324187,
+        "sha256": "9dc7d2492419d52a174792d4d827292dbb466ddbc1238e2d53f877c1962484a1"
+      },
+      "page": "https://www.fiilex.com/products/G3_Color.php"
+    },
+    {
+      "id": "fiilex.g6-color.datasheet",
+      "modelIds": [
+        "fiilex.g6-color"
+      ],
+      "kind": "datasheet",
+      "title": "G6 COLOR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/G6/DATASHEET%20for%20G6%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1863755,
+        "sha256": "f0c705d5d4b15977f9e056b82efc975b9c113438a87d7d1ac76a9b9c86f1f9e7"
+      },
+      "page": "https://www.fiilex.com/products/G6_Color.php"
+    },
+    {
+      "id": "fiilex.g6-color.manual",
+      "modelIds": [
+        "fiilex.g6-color"
+      ],
+      "kind": "manual",
+      "title": "G6 COLOR user guide",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/G6/User%20Guide%20for%20G6%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1571349,
+        "sha256": "ac19bc03346f66c1c9ae1b8628b0ee2cec0ed277eb9fd999af65c8325daa90d1"
+      },
+      "page": "https://www.fiilex.com/products/G6_Color.php"
+    },
+    {
+      "id": "fiilex.g9-color.datasheet",
+      "modelIds": [
+        "fiilex.g9-color"
+      ],
+      "kind": "datasheet",
+      "title": "G9 COLOR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/G9/DATASHEET%20for%20G9%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 510921,
+        "sha256": "b2e137b00cdbdb2647e61a22181b3ee2f5cfd40428b13b2258c4b2146da89572"
+      },
+      "page": "https://www.fiilex.com/products/G9_Color.php"
+    },
+    {
+      "id": "fiilex.k10-color.datasheet",
+      "modelIds": [
+        "fiilex.k10-color"
+      ],
+      "kind": "datasheet",
+      "title": "K10 COLOR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/K10/DATASHEET%20for%20K10%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1348212,
+        "sha256": "0de2c5dcbbab4371c391e4120f8831d43ba435a8b0f97ad1ba8d92c8c9ed153e"
+      },
+      "page": "https://www.fiilex.com/products/K10_Color.php"
+    },
+    {
+      "id": "fiilex.k10-color.manual",
+      "modelIds": [
+        "fiilex.k10-color"
+      ],
+      "kind": "manual",
+      "title": "K10 COLOR user guide",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/K10/User%20Guide%20for%20K10%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1482785,
+        "sha256": "51534b10f6ff5f42f43f14d2594825c9fe7cd87081fea4db889d501af5c729ef"
+      },
+      "page": "https://www.fiilex.com/products/K10_Color.php"
+    },
+    {
+      "id": "fiilex.k40-color.datasheet",
+      "modelIds": [
+        "fiilex.k40-color"
+      ],
+      "kind": "datasheet",
+      "title": "K40 COLOR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/K40/DATASHEET%20for%20K40%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 44540278,
+        "sha256": "0a04016272640ebe16923ed52640c0f792c253964ae76a71f452ce4de572276c"
+      },
+      "page": "https://www.fiilex.com/products/K40_Color.php"
+    },
+    {
+      "id": "fiilex.matrix-color.datasheet",
+      "modelIds": [
+        "fiilex.matrix-color"
+      ],
+      "kind": "datasheet",
+      "title": "Matrix COLOR datasheet",
+      "version": "A5",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Matrix_CL/5100066-004_A5_DATASHEET%20for%20MATRIX%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1065621,
+        "sha256": "f2076de5581120d8826b95f7717924f2d48ca6dbdc8127e0a83b4aa5d645e7d1"
+      },
+      "page": "https://www.fiilex.com/products/Matrix_Color.php"
+    },
+    {
+      "id": "fiilex.matrix-color.manual",
+      "modelIds": [
+        "fiilex.matrix-color"
+      ],
+      "kind": "manual",
+      "title": "Matrix COLOR user guide",
+      "version": "A3",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Matrix_CL/5870148-003_A3_USER%20GUIDE%20for%20MATRIX%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1061640,
+        "sha256": "db0b8b9b457560e6464d842945e5f55d06a6c98c4e4953ad4223700f032bed92"
+      },
+      "page": "https://www.fiilex.com/products/Matrix_Color.php"
+    },
+    {
+      "id": "fiilex.p3-color.datasheet",
+      "modelIds": [
+        "fiilex.p3-color"
+      ],
+      "kind": "datasheet",
+      "title": "P3 COLOR datasheet",
+      "version": "A5",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/P3/5100066-005_A5_DATASHEET%20for%20P3%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1047203,
+        "sha256": "b5df3bcc35fa013cd597231f6c273e9c44b6c1770f1b49b443919944158fd689"
+      },
+      "page": "https://www.fiilex.com/products/P3_Color.php"
+    },
+    {
+      "id": "fiilex.p3-color.manual",
+      "modelIds": [
+        "fiilex.p3-color"
+      ],
+      "kind": "manual",
+      "title": "P3 COLOR user guide",
+      "version": "A3",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/P3/5870148-005_A3_USER%20GUIDE%20for%20P3%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 979682,
+        "sha256": "dfbb5a18458fe47c44112609ea7c7ab944cd7499ea7f70caadce8aa15838a36a"
+      },
+      "page": "https://www.fiilex.com/products/P3_Color.php"
+    },
+    {
+      "id": "fiilex.q10-color-lr.datasheet",
+      "modelIds": [
+        "fiilex.q10-color-lr"
+      ],
+      "kind": "datasheet",
+      "title": "Q10 COLOR-LR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q10/5100066-009_DATASHEET%20for%20Q10%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1977576,
+        "sha256": "64a49fa05254c9ad27790c9cadd9452bfc8e1b6841b1129552dae2f9bdbc5363"
+      },
+      "page": "https://www.fiilex.com/products/Q10_Color.php"
+    },
+    {
+      "id": "fiilex.q3-color-lr.datasheet",
+      "modelIds": [
+        "fiilex.q3-color-lr"
+      ],
+      "kind": "datasheet",
+      "title": "Q3 COLOR-LR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q3_CL/DATASHEET%20for%20Q3%20COLOR-LR.pdf",
+        "extension": "pdf",
+        "size": 1229199,
+        "sha256": "72a256a8eb196a3c472d7f387b496014a4f2802aead2ca1fe79a2c24f7c66bf3"
+      },
+      "page": "https://www.fiilex.com/products/Q3_Color.php"
+    },
+    {
+      "id": "fiilex.q3-color-lr.manual",
+      "modelIds": [
+        "fiilex.q3-color-lr"
+      ],
+      "kind": "manual",
+      "title": "Q3 COLOR-LR user guide",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q3_CL/User%20Guide%20for%20Q3%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1178770,
+        "sha256": "381fe0c882b8e0222682c2e5b8419a9dc8aba2079afcaa221ebd0597d8db782c"
+      },
+      "page": "https://www.fiilex.com/products/Q3_Color.php"
+    },
+    {
+      "id": "fiilex.q5-color.datasheet",
+      "modelIds": [
+        "fiilex.q5-color"
+      ],
+      "kind": "datasheet",
+      "title": "Q5 COLOR datasheet",
+      "version": "A7",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q5/5100066-001_A7_DATASHEET%20for%20Q5%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1208048,
+        "sha256": "97b18a95d978b0ad16b214bfc8365803c34a3428478085085c9b5a9142d88add"
+      },
+      "page": "https://www.fiilex.com/products/Q5_Color.php"
+    },
+    {
+      "id": "fiilex.q5-color.manual",
+      "modelIds": [
+        "fiilex.q5-color"
+      ],
+      "kind": "manual",
+      "title": "Q5 COLOR user guide",
+      "version": "A3",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q5/5870148-001_A3_USER%20GUIDE%20for%20Q5%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1073500,
+        "sha256": "051d9c05b29e23fc6790bcbf635770cea5068c3c4c3f094a7450f3199467430a"
+      },
+      "page": "https://www.fiilex.com/products/Q5_Color.php"
+    },
+    {
+      "id": "fiilex.q6-color.datasheet",
+      "modelIds": [
+        "fiilex.q6-color"
+      ],
+      "kind": "datasheet",
+      "title": "Q6 COLOR datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q6_CL/DATASHEET%20for%20Q6%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1289829,
+        "sha256": "9ef574bdd8aefd7e964d0ce4c688f24a976fc502c23f6fc7abd70038c15acff9"
+      },
+      "page": "https://www.fiilex.com/products/Q6_Color.php"
+    },
+    {
+      "id": "fiilex.q6-color.manual",
+      "modelIds": [
+        "fiilex.q6-color"
+      ],
+      "kind": "manual",
+      "title": "Q6 COLOR user guide",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q6_CL/User%20Guide%20for%20Q6%20COLOR.pdf",
+        "extension": "pdf",
+        "size": 1262132,
+        "sha256": "46ada0c4c82f575a615d48cf9eba14cf67e96d1e4e27726ebfa7afacb7f89e75"
+      },
+      "page": "https://www.fiilex.com/products/Q6_Color.php"
+    },
+    {
+      "id": "fiilex.q8-color-lr.datasheet",
+      "modelIds": [
+        "fiilex.q8-color-lr"
+      ],
+      "kind": "datasheet",
+      "title": "Q8 COLOR-LR datasheet",
+      "version": "A4",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q8_CL/5100066-008_A4_DATASHEET%20for%20Q8%20COLOR-LR.pdf",
+        "extension": "pdf",
+        "size": 1370636,
+        "sha256": "890f87ae22bc250cfa6b32a5147769575a58500246f96becb797075dc71dc0a7"
+      },
+      "page": "https://www.fiilex.com/products/Q8_Color.php"
+    },
+    {
+      "id": "fiilex.q8-color-lr.manual",
+      "modelIds": [
+        "fiilex.q8-color-lr"
+      ],
+      "kind": "manual",
+      "title": "Q8 COLOR-LR user guide",
+      "version": "A2",
+      "date": null,
+      "file": {
+        "url": "https://www.fiilex.com/downloads/Q8_CL/5870148-011_A2_USER%20GUIDE%20for%20Q8%20COLOR%20LR.pdf",
+        "extension": "pdf",
+        "size": 1316661,
+        "sha256": "1c24de7a12bc23c18ac8868b91cbd0a6c5f37b21df2c4758c153f8d3e6d47ed9"
+      },
+      "page": "https://www.fiilex.com/products/Q8_Color.php"
+    },
+    {
+      "id": "litegear.litemat-plus-1.datasheet",
+      "modelIds": [
+        "litegear.litemat-plus-1"
+      ],
+      "kind": "datasheet",
+      "title": "LiteMat Plus 1 datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/13712/",
+        "extension": "pdf",
+        "size": 2527241,
+        "sha256": "9f88ceb4dc657e256e323d537b4f54ec47c70b312291476132d7234725dca7a0",
+        "name": "LiteMat Plus 1 datasheet.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/"
+    },
+    {
+      "id": "litegear.litemat-plus-2.datasheet",
+      "modelIds": [
+        "litegear.litemat-plus-2"
+      ],
+      "kind": "datasheet",
+      "title": "LiteMat Plus 2 datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/13711/",
+        "extension": "pdf",
+        "size": 2036693,
+        "sha256": "109ccfdc7631f670b6d48b87c66c87264c5cb9c2e9125f093d69eefd2ed36daa",
+        "name": "LiteMat Plus 2 datasheet.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/"
+    },
+    {
+      "id": "litegear.litemat-plus-2l.datasheet",
+      "modelIds": [
+        "litegear.litemat-plus-2l"
+      ],
+      "kind": "datasheet",
+      "title": "LiteMat Plus 2L datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/13713/",
+        "extension": "pdf",
+        "size": 2049192,
+        "sha256": "2228bab48cd8d015bb1ce7002a0cfa054f0da875fe4d74e19636b571bb7b0fa6",
+        "name": "LiteMat Plus 2L datasheet.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/"
+    },
+    {
+      "id": "litegear.litemat-plus-3.datasheet",
+      "modelIds": [
+        "litegear.litemat-plus-3"
+      ],
+      "kind": "datasheet",
+      "title": "LiteMat Plus 3 datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/13714/",
+        "extension": "pdf",
+        "size": 2246705,
+        "sha256": "c4a2b3d71b8f57d72d7ab3a8c88db9f14f40cf21f802cae2bd8f7b9f745c1e55",
+        "name": "LiteMat Plus 3 datasheet.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/"
+    },
+    {
+      "id": "litegear.litemat-plus-4.datasheet",
+      "modelIds": [
+        "litegear.litemat-plus-4"
+      ],
+      "kind": "datasheet",
+      "title": "LiteMat Plus 4 datasheet",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/13710/",
+        "extension": "pdf",
+        "size": 944990,
+        "sha256": "0c0f450c60c0f2856f4950916cc121a2430e97a1f307b96b85f74ff7d370c9cb",
+        "name": "LiteMat Plus 4 datasheet.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/"
+    },
+    {
+      "id": "litegear.spectrum.dmx",
+      "modelIds": [
+        "litegear.litemat-spectrum-gen2-1",
+        "litegear.litemat-spectrum-gen2-2",
+        "litegear.litemat-spectrum-gen2-2l",
+        "litegear.litemat-spectrum-gen2-3",
+        "litegear.litemat-spectrum-gen2-4",
+        "litegear.litemat-spectrum-gen2-8"
+      ],
+      "kind": "dmx",
+      "title": "Spectrum OS DMX tables",
+      "version": "4.0",
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/18596/",
+        "extension": "pdf",
+        "size": 758297,
+        "sha256": "7ba8cec89e93a9bf0358c6831102226f327bc2ecc95e06d3c09ba150b27bd82e",
+        "name": "RDM-DMX-Profile-Tables-Spectrum-OS-4.0.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/",
+      "part": "LiteDimmer Spectrum dimmer"
+    },
+    {
+      "id": "litegear.spectrum.firmware",
+      "modelIds": [
+        "litegear.litemat-spectrum-gen2-1",
+        "litegear.litemat-spectrum-gen2-2",
+        "litegear.litemat-spectrum-gen2-2l",
+        "litegear.litemat-spectrum-gen2-3",
+        "litegear.litemat-spectrum-gen2-4",
+        "litegear.litemat-spectrum-gen2-8"
+      ],
+      "kind": "firmware",
+      "title": "Spectrum OS firmware",
+      "version": "4.0.06",
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/18586/",
+        "extension": "bin",
+        "size": 1252136,
+        "sha256": "5fe3bfe2709d9523b66e79552ace4859f3889edad5677bb6106870abb0ef8cc1",
+        "name": "B0M04006.bin"
+      },
+      "page": "https://kinoflo.com/downloads/",
+      "part": "LiteDimmer Spectrum dimmer"
+    },
+    {
+      "id": "litegear.spectrum.manual-ac-600",
+      "modelIds": [
+        "litegear.litemat-spectrum-gen2-1",
+        "litegear.litemat-spectrum-gen2-2",
+        "litegear.litemat-spectrum-gen2-2l",
+        "litegear.litemat-spectrum-gen2-3",
+        "litegear.litemat-spectrum-gen2-4",
+        "litegear.litemat-spectrum-gen2-8"
+      ],
+      "kind": "manual",
+      "title": "LiteDimmer Spectrum AC 600 user guide",
+      "version": "4.0",
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/18594/",
+        "extension": "pdf",
+        "size": 1362625,
+        "sha256": "3c4f6f04ddb7b8a233f44adcbf498528e5bd219ca56494d806617b360b10d759",
+        "name": "LiteDimmer-Spectrum-AC600-OS4-Guide.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/",
+      "part": "LiteDimmer Spectrum AC 600"
+    },
+    {
+      "id": "litegear.spectrum.manual-ac-dc",
+      "modelIds": [
+        "litegear.litemat-spectrum-gen2-1",
+        "litegear.litemat-spectrum-gen2-2",
+        "litegear.litemat-spectrum-gen2-2l",
+        "litegear.litemat-spectrum-gen2-3",
+        "litegear.litemat-spectrum-gen2-4",
+        "litegear.litemat-spectrum-gen2-8"
+      ],
+      "kind": "manual",
+      "title": "LiteDimmer Spectrum AC/DC 200 and 400 user guide",
+      "version": "4.0",
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/18592/",
+        "extension": "pdf",
+        "size": 1365092,
+        "sha256": "4ec3ab2499c570d79277fbaf909a276a0d0c86a8e2d2d589551847f958c77ce2",
+        "name": "LiteDimmer-Spectrum-AC-DC-200-400-OS4-Guide.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/",
+      "part": "LiteDimmer Spectrum AC/DC 200 and 400"
+    },
+    {
+      "id": "litegear.spectrum.quick-guide",
+      "modelIds": [
+        "litegear.litemat-spectrum-gen2-1",
+        "litegear.litemat-spectrum-gen2-2",
+        "litegear.litemat-spectrum-gen2-2l",
+        "litegear.litemat-spectrum-gen2-3",
+        "litegear.litemat-spectrum-gen2-4",
+        "litegear.litemat-spectrum-gen2-8"
+      ],
+      "kind": "quick-guide",
+      "title": "LiteMat Spectrum (2023) quick start guide",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/13868/",
+        "extension": "pdf",
+        "size": 1797995,
+        "sha256": "e86531f43c176cad46a065429f3bde00fe3a0f9c4659ebe83cc7d9b864cbd52a",
+        "name": "LiteMat Spectrum (2023) quick start guide.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/"
+    },
+    {
+      "id": "litegear.spectrum.release-notes",
+      "modelIds": [
+        "litegear.litemat-spectrum-gen2-1",
+        "litegear.litemat-spectrum-gen2-2",
+        "litegear.litemat-spectrum-gen2-2l",
+        "litegear.litemat-spectrum-gen2-3",
+        "litegear.litemat-spectrum-gen2-4",
+        "litegear.litemat-spectrum-gen2-8"
+      ],
+      "kind": "release-notes",
+      "title": "Spectrum OS release notes",
+      "version": "4.0",
+      "date": null,
+      "file": {
+        "url": "https://kinoflo.com/get-download/18598/",
+        "extension": "pdf",
+        "size": 348713,
+        "sha256": "00fda873d5bd9555b4b4d0053528ba76b24ca9be610e1390d1d95234bd3c09a9",
+        "name": "Spectrum-OS-4.0-Release-Notes.pdf"
+      },
+      "page": "https://kinoflo.com/downloads/",
+      "part": "LiteDimmer Spectrum dimmer"
+    },
+    {
+      "id": "litepanels.gemini.firmware",
+      "modelIds": [
+        "litepanels.gemini-2x1-hard",
+        "litepanels.gemini-2x1-soft"
+      ],
+      "kind": "firmware",
+      "title": "Gemini firmware",
+      "version": "E5",
+      "date": "2024-05",
+      "file": null,
+      "page": "https://help.litepanels.com/en/gemini-firmware-e5.html"
+    },
+    {
+      "id": "litepanels.gemini.manual",
+      "modelIds": [
+        "litepanels.gemini-2x1-hard",
+        "litepanels.gemini-2x1-soft"
+      ],
+      "kind": "manual",
+      "title": "Gemini online help",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://help.litepanels.com/en/gemini-configuration.html"
+    },
+    {
+      "id": "litepanels.gemini.release-notes",
+      "modelIds": [
+        "litepanels.gemini-2x1-hard",
+        "litepanels.gemini-2x1-soft"
+      ],
+      "kind": "release-notes",
+      "title": "Gemini firmware release notes",
+      "version": "E5",
+      "date": "2024-05",
+      "file": {
+        "url": "https://www.litepanels.com/wp-content/uploads/2023/12/GEMINI-FIRMWARE-RELEASE-NOTES-E5-V3.pdf",
+        "extension": "pdf",
+        "size": null,
+        "sha256": null
+      },
+      "page": "https://help.litepanels.com/en/gemini-firmware-e5.html"
+    },
+    {
+      "id": "nanlux.dyno-1200c.firmware",
+      "modelIds": [
+        "nanlux.dyno-1200c"
+      ],
+      "kind": "firmware",
+      "title": "Dyno 1200C firmware",
+      "version": "1.10.62",
+      "date": "2025-04-11",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1744366566240-949738-113388344808272-Dyno_1200C_V1.10.62.zip",
+        "extension": "zip",
+        "size": 756122,
+        "sha256": "6453c1b523f54e4d6283124872d62bd62eab6f7fbe542d91f8c70b79e39629db"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.dyno-650c.dyno-1200c.dmx",
+      "modelIds": [
+        "nanlux.dyno-650c",
+        "nanlux.dyno-1200c"
+      ],
+      "kind": "dmx",
+      "title": "Dyno 650C and Dyno 1200C DMX charts",
+      "version": null,
+      "date": "2023-02-05",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701136186549-927397-11338834471-Dyno+650C%EF%BC%8FDyno+1200C+DMX+REFERENCE+GUIDE+B+V2+20230205+W.pdf",
+        "extension": "pdf",
+        "size": 1726764,
+        "sha256": "e721ca4b02a315ade7496ce2e8bb544d70c70d55adbb1bbb55dc4ff759518601"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.dyno-650c.dyno-1200c.manual",
+      "modelIds": [
+        "nanlux.dyno-650c",
+        "nanlux.dyno-1200c"
+      ],
+      "kind": "manual",
+      "title": "Dyno 650C and Dyno 1200C user manual",
+      "version": null,
+      "date": "2023-02-05",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701136099732-641627-11338834471-Dyno+650C%EF%BC%8F1200C+Manual%EF%BC%88NANLUX%EF%BC%89D%E7%89%88+V4+20230205+W.pdf",
+        "extension": "pdf",
+        "size": 24180969,
+        "sha256": "c07dca43cd71a845159e4ab36093cf968bb83bbefd9a2395ef1ba361fc6d25a9"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.dyno-650c.firmware",
+      "modelIds": [
+        "nanlux.dyno-650c"
+      ],
+      "kind": "firmware",
+      "title": "Dyno 650C firmware",
+      "version": "1.10.62",
+      "date": "2025-04-11",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1744366554211-078238-113388344808272-Dyno_650C_V1.10.62.zip",
+        "extension": "zip",
+        "size": 751258,
+        "sha256": "4d674b2bd36d9d0470045d89963eb9df85b52eccad11958861f5a3eb559a71fc"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-1200.dmx",
+      "modelIds": [
+        "nanlux.evoke-1200"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 1200 DMX charts",
+      "version": null,
+      "date": "2021-11-03",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701080735695-203116-11338834471-Evoke+1200+DMX+REFERENCE+GUIDE%EF%BC%88NANLUX%EF%BC%89B+V2+20211103+W.pdf",
+        "extension": "pdf",
+        "size": 559085,
+        "sha256": "50217767e481b406615c2ac4fc9f64bce5d19ea8ab0d3efb5f17d8171f1ca5e6"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-1200.firmware",
+      "modelIds": [
+        "nanlux.evoke-1200"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 1200 firmware",
+      "version": "0.02.02",
+      "date": "2023-11-28",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701136659116-580663-11338834480-EVOKE_1200_V0.02.02.zip",
+        "extension": "zip",
+        "size": 904556,
+        "sha256": "9b11eba37d37e6faa2a7b3d1ad33f399e4af799180d90407345578ba76e1378b"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-1200.manual",
+      "modelIds": [
+        "nanlux.evoke-1200"
+      ],
+      "kind": "manual",
+      "title": "Evoke 1200 user manual",
+      "version": null,
+      "date": "2023-06-21",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701080758954-241869-11338834471-Evoke+1200+Manual%EF%BC%88NANLUX%EF%BC%89F+V6+20230621+W.pdf",
+        "extension": "pdf",
+        "size": 17239515,
+        "sha256": "5f71c06a456a3bb17bb8b79171e442f3b3bf11151cc4368d741312860201ef30"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-1200b.dmx",
+      "modelIds": [
+        "nanlux.evoke-1200b"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 1200B DMX charts",
+      "version": null,
+      "date": "2022-08-30",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701081200682-488419-11338834471-Evoke+1200B+DMX+REFERENCE+GUIDE%EF%BC%88NANLUX%EF%BC%89B+V2+20220830+W.pdf",
+        "extension": "pdf",
+        "size": 341195,
+        "sha256": "531d0a4e6edbade84274904715eca1d2c142b4239856a2d88918a697192e72ff"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-1200b.firmware",
+      "modelIds": [
+        "nanlux.evoke-1200b"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 1200B firmware",
+      "version": "1.04.02",
+      "date": "2024-07-04",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1720067210584-963457-113388344808269-EVOKE_1200B_V1.04.02.zip",
+        "extension": "zip",
+        "size": 551124,
+        "sha256": "1a785c71ab46c7d10abbb3634cc635914a3aeb53f617abfe654099c3c6c82dde"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-1200b.manual",
+      "modelIds": [
+        "nanlux.evoke-1200b"
+      ],
+      "kind": "manual",
+      "title": "Evoke 1200B user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768006676876-199745-11338834471-Evoke+1200B%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88NANLUX%EF%BC%89C%E7%89%88+P00008-SM-006_C01+W.pdf",
+        "extension": "pdf",
+        "size": 20817711,
+        "sha256": "f774f874c5bc25ae7b9657d8023a3a3dec436146b4b54a959b9c481126283d47"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-150c.dmx",
+      "modelIds": [
+        "nanlux.evoke-150c"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 150C DMX charts",
+      "version": "1.2",
+      "date": "2026-01-14",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768959941117-906101-1133883637016734-Evoke150C_DMXCharts_EN_V1.2_20260114.pdf",
+        "extension": "pdf",
+        "size": 608151,
+        "sha256": "cd7602c958d0ae9fbaa24db2601d20529370efa6e9bcdde16aedf45c44a68e5c"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-150c.firmware",
+      "modelIds": [
+        "nanlux.evoke-150c"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 150C firmware",
+      "version": "1.05.03",
+      "date": "2026-11-20",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1795170972653-301955-1133883448016348-Evoke_150C_V1.05.03.zip",
+        "extension": "zip",
+        "size": 2005608,
+        "sha256": "c563aeab3fcac8d7340d125c289199dcf3cabce76940c54e255c5ef939e685fc"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-150c.manual",
+      "modelIds": [
+        "nanlux.evoke-150c"
+      ],
+      "kind": "manual",
+      "title": "Evoke 150C user manual",
+      "version": "1.2",
+      "date": "2025-09-16",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768006915891-167895-11338834471-Nanlux_Evoke150C_UserManual_EN_V1.2_20250916+W.pdf",
+        "extension": "pdf",
+        "size": 7652132,
+        "sha256": "f978b151a91279e18522f521cf7df6eea80519a2668b933b2a5d1bb322147946"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-2400b.dmx",
+      "modelIds": [
+        "nanlux.evoke-2400b"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 2400B DMX charts",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768007413347-882164-1133883637016734-Evoke_2400B_DMX_REFERENCE_GUIDE_EN.pdf",
+        "extension": "pdf",
+        "size": 683198,
+        "sha256": "09c81377aa4b6aa6e3e292dcc605c4b7d502b2b083773f04338f0130bd5929af"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-2400b.firmware",
+      "modelIds": [
+        "nanlux.evoke-2400b"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 2400B firmware",
+      "version": "1.09.01",
+      "date": "2025-09-28",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1758274577262-475690-113388344808281-Evoke_2400B_V1.09.01.zip",
+        "extension": "zip",
+        "size": 747930,
+        "sha256": "2896f0a8137cb58d385214ecc705c1781d51b47bb4d00a8750c1bc0094d8aef3"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-2400b.manual",
+      "modelIds": [
+        "nanlux.evoke-2400b"
+      ],
+      "kind": "manual",
+      "title": "Evoke 2400B user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768006773477-091406-11338834471-Evoke+2400B%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88NANLUX%EF%BC%89D%E7%89%88P00010-SM-002_D02+W.pdf",
+        "extension": "pdf",
+        "size": 29080353,
+        "sha256": "bcb3cb1d8b4acb89f9166bbec614f9614c40dccf48e1fd3b40da41904ad435c2"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-5000b.dmx",
+      "modelIds": [
+        "nanlux.evoke-5000b"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 5000B DMX charts",
+      "version": "1.3",
+      "date": "2025-12-16",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768007355782-337065-1133883637016734-Nanlux_Evoke5000B_DMXCharts_EN_V1.3_20251216.pdf",
+        "extension": "pdf",
+        "size": 441051,
+        "sha256": "89534497d898b604331083b6d629405749336b471f7ed1cc86a9645aa021a354"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-5000b.firmware",
+      "modelIds": [
+        "nanlux.evoke-5000b"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 5000B firmware",
+      "version": "1.07.01",
+      "date": "2026-01-16",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768551297117-579129-1133883448012592-Evoke_5000B_V1.07.01.zip",
+        "extension": "zip",
+        "size": 1970408,
+        "sha256": "f4826d96eff23338b1954eeabda2a75792223973ab1ce5ea334bf766042fafa2"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-5000b.manual",
+      "modelIds": [
+        "nanlux.evoke-5000b"
+      ],
+      "kind": "manual",
+      "title": "Evoke 5000B user manual",
+      "version": "1.5",
+      "date": "2025-05-12",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768006838487-525045-11338834471-Nanlux_Evoke5000B_UserManual_EN_V1.5_20250512+W.pdf",
+        "extension": "pdf",
+        "size": 9487475,
+        "sha256": "878dccf83c13eec1939b5da12664e29fbc03e359b36a14643e207bb19b59f3fc"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-5c.dmx",
+      "modelIds": [
+        "nanlux.evoke-5c"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 5C DMX charts",
+      "version": "1.4",
+      "date": "2026-03-30",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1776251853565-483639-1133883637016734-Nanlux_Evoke5C_DMXCharts_EN_V1.4_20260330.pdf",
+        "extension": "pdf",
+        "size": 597919,
+        "sha256": "cf447320fcef5b9468c1a5b61e97631a7a96dc99b5d9773bbdcf9486feef1414"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-5c.firmware",
+      "modelIds": [
+        "nanlux.evoke-5c"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 5C firmware",
+      "version": "1.03.04",
+      "date": "2026-10-23",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1791887937098-759187-1133883448019729-Evoke_5C_V1.03.04.zip",
+        "extension": "zip",
+        "size": 1348334,
+        "sha256": "55e7cfa8ea8c39362c4426f57ef899d46da27a1a39b93c3a737722867de5a3e0"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-5c.manual",
+      "modelIds": [
+        "nanlux.evoke-5c"
+      ],
+      "kind": "manual",
+      "title": "Evoke 5C user manual",
+      "version": "1.1",
+      "date": "2026-03-16",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1776252307363-857413-11338834471-Nanlux_Evoke5C_UserManual_EN_V1.1_20260316+W.pdf",
+        "extension": "pdf",
+        "size": 3850255,
+        "sha256": "defb921830195abc60dc5b77b88877c8b89d027d4838299f3ebb0a5611bbcc67"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-600c.dmx",
+      "modelIds": [
+        "nanlux.evoke-600c"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 600C DMX charts",
+      "version": "1.2",
+      "date": "2025-08-26",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1757392111571-823637-11338836370-Nanlux_Evoke600C_DMXCharts_EN_V1.2_20250826.pdf",
+        "extension": "pdf",
+        "size": 617740,
+        "sha256": "ef28109d5124e9a8b7c3f3753cfde853761e73eec0fbf5238c4f9c8f8ef0b586"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-600c.firmware",
+      "modelIds": [
+        "nanlux.evoke-600c"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 600C firmware",
+      "version": "1.04.26",
+      "date": "2026-12-11",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1796984155783-503977-1133883448015342-Evoke_600C_V1.04.26.zip",
+        "extension": "zip",
+        "size": 1913015,
+        "sha256": "9cecdcbc24cf04eeb5e7b3e95f73341491c0f1f7ef86161eaa3e26d6b573f3a5"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-600c.manual",
+      "modelIds": [
+        "nanlux.evoke-600c"
+      ],
+      "kind": "manual",
+      "title": "Evoke 600C user manual",
+      "version": "1.5",
+      "date": "2025-12-19",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768006962447-732560-11338834471-Nanlux_Evoke600C_UserManual_EN_V1.5_20251219+W.pdf",
+        "extension": "pdf",
+        "size": 6016463,
+        "sha256": "4379e0082bef381aa062fa8f6361ae01fbe59d204f5a2aeab2cddf8cbde676cc"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-900c.dmx",
+      "modelIds": [
+        "nanlux.evoke-900c"
+      ],
+      "kind": "dmx",
+      "title": "Evoke 900C DMX charts",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768005584770-147207-11338836370-Evoke_900C_DMX_REFERENCE_GUIDE_EN.pdf",
+        "extension": "pdf",
+        "size": 631055,
+        "sha256": "108e28972655b058cff955980693928c155d309ecef4cccdbb62b1bc71812c7f"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-900c.firmware",
+      "modelIds": [
+        "nanlux.evoke-900c"
+      ],
+      "kind": "firmware",
+      "title": "Evoke 900C firmware",
+      "version": "1.09.01",
+      "date": "2025-06-19",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1750048130104-710466-113388344808278-Evoke_900C_V1.09.01.zip",
+        "extension": "zip",
+        "size": 759147,
+        "sha256": "9c5d0b5297bd1bcdb5159c8a3b971c0b96f2a7ac48ed5889ea0495588656f7ea"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.evoke-900c.manual",
+      "modelIds": [
+        "nanlux.evoke-900c"
+      ],
+      "kind": "manual",
+      "title": "Evoke 900C user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1768005904920-978320-11338834471-Evoke+900C%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88NANLUX%EF%BC%89D%E7%89%88P00009-SM-005_D01+W.pdf",
+        "extension": "pdf",
+        "size": 30472453,
+        "sha256": "491b4c6dabc07b4e4f3221dd0722efc286ba4f4b897bd73a5971da48e685c962"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.matrix-2500b.dmx",
+      "modelIds": [
+        "nanlux.matrix-2500b"
+      ],
+      "kind": "dmx",
+      "title": "Matrix 2500B DMX charts",
+      "version": "1.2",
+      "date": "2026-02-02",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1779103048289-734277-1133883637016734-Nanlux_Matrix2500B_DMXCharts_EN_V1.2_20260202.pdf",
+        "extension": "pdf",
+        "size": 461008,
+        "sha256": "b4737203bbce30f9ea63eea5a348571af7d4c6e4c907cca986191056a9ceb08a"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.matrix-2500b.firmware",
+      "modelIds": [
+        "nanlux.matrix-2500b"
+      ],
+      "kind": "firmware",
+      "title": "Matrix 2500B firmware",
+      "version": "1.03.03",
+      "date": "2026-10-23",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1792751090770-449773-1133883448022704-Matrix_2500B_V1.03.03.zip",
+        "extension": "zip",
+        "size": 1686605,
+        "sha256": "7f4d6db17b6fc0dd036f5bf00831c6251bccd4520c30a0dfe809af9d739d77ae"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.matrix-2500b.manual",
+      "modelIds": [
+        "nanlux.matrix-2500b"
+      ],
+      "kind": "manual",
+      "title": "Matrix 2500B user manual",
+      "version": "1.1",
+      "date": "2026-05-15",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1779961428214-598783-11338834471-Nanlux_Matrix2500B_UserManual_EN_V1.1_20260515+W.pdf",
+        "extension": "pdf",
+        "size": 14509301,
+        "sha256": "61218d90214d68e0c61d36de56e87047db06818eee35089e7dec29a55a0baf16"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.matrix-2500c.dmx",
+      "modelIds": [
+        "nanlux.matrix-2500c"
+      ],
+      "kind": "dmx",
+      "title": "Matrix 2500C DMX charts",
+      "version": "1.2",
+      "date": "2026-02-02",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1779103039889-427341-1133883637016734-Nanlux_Matrix2500C_DMXCharts_EN_V1.2_20260202.pdf",
+        "extension": "pdf",
+        "size": 922800,
+        "sha256": "27aab669a996d62e3de4259a7b007f1560640fbfc271392d2b66cae1786fc7d9"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.matrix-2500c.firmware",
+      "modelIds": [
+        "nanlux.matrix-2500c"
+      ],
+      "kind": "firmware",
+      "title": "Matrix 2500C firmware",
+      "version": "1.05.01",
+      "date": "2026-11-20",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1795170782770-654049-1133883448022704-Matrix_2500C_V1.05.01.zip",
+        "extension": "zip",
+        "size": 1845126,
+        "sha256": "98f339df9f0a32c741657e387675f9a288b794a83a8900d1b7ca29548f7980df"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.matrix-2500c.manual",
+      "modelIds": [
+        "nanlux.matrix-2500c"
+      ],
+      "kind": "manual",
+      "title": "Matrix 2500C user manual",
+      "version": "1.1",
+      "date": "2026-05-15",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1779961448956-139323-11338834471-Nanlux_Matrix2500C_UserManual_EN_V1.1_20260515+W.pdf",
+        "extension": "pdf",
+        "size": 14658842,
+        "sha256": "2816e48b48593bc1f1af7fa18bb61a10131dd56a44362068461945baad59ce45"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-140b.firmware",
+      "modelIds": [
+        "nanlux.tk-140b"
+      ],
+      "kind": "firmware",
+      "title": "TK-140B firmware",
+      "version": "1.05.01",
+      "date": "2026-03-27",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1774492620685-244145-113388344808275-TK_140B_V1.05.01.zip",
+        "extension": "zip",
+        "size": 578877,
+        "sha256": "61212a819f6e6627834141bcdb3839abe59770599226def5d6716b211510d846"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-140b.tk-280b.dmx",
+      "modelIds": [
+        "nanlux.tk-140b",
+        "nanlux.tk-280b"
+      ],
+      "kind": "dmx",
+      "title": "TK-140B and TK-280B DMX charts",
+      "version": null,
+      "date": "2020-12-25",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701137831132-487669-11338834480-TK-140B%EF%BC%8FTK-280B+DMX+REFERENCE+GUIDE+V1+20201225+W.pdf",
+        "extension": "pdf",
+        "size": 18189648,
+        "sha256": "e6139d5a723d2e981c1ed66dcd2db2b291ec0e3561afa5d99ecca6b65371dc3a"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-140b.tk-280b.manual",
+      "modelIds": [
+        "nanlux.tk-140b",
+        "nanlux.tk-280b"
+      ],
+      "kind": "manual",
+      "title": "TK-140B and TK-280B user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1777446224769-811830-11338834471-TK-140B%EF%BC%8FTK-280BManual%EF%BC%88NANLUX%EF%BC%89C%E7%89%88+P00065-SM-001_C01+W.pdf",
+        "extension": "pdf",
+        "size": 10053795,
+        "sha256": "f4c6a19a0e41a4f59f20dacbb78792c726cec785383d34c1c08a500419232634"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-200.firmware",
+      "modelIds": [
+        "nanlux.tk-200"
+      ],
+      "kind": "firmware",
+      "title": "TK-200 firmware",
+      "version": "0.04.08",
+      "date": "2023-11-29",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701138354912-745768-11338834480-TK_200_V0.04.08.zip",
+        "extension": "zip",
+        "size": 734053,
+        "sha256": "1a10e479823cb1c17ecba99f5363d423ef4bedd5309fc09e0706fe30e83636dd"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-200.tk-450.dmx",
+      "modelIds": [
+        "nanlux.tk-200",
+        "nanlux.tk-450"
+      ],
+      "kind": "dmx",
+      "title": "TK-200 and TK-450 DMX charts",
+      "version": null,
+      "date": "2021-12-08",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701137783796-562944-11338834480-TK-200%EF%BC%8FTK-450+DMX+REFERENCE+GUIDE+B+V2+20211208+W.pdf",
+        "extension": "pdf",
+        "size": 559663,
+        "sha256": "6cc774508b1e15cab0c31774b432afec9f0c43db7305880160846180a5aff478"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-200.tk-450.manual",
+      "modelIds": [
+        "nanlux.tk-200",
+        "nanlux.tk-450"
+      ],
+      "kind": "manual",
+      "title": "TK-200 and TK-450 user manual",
+      "version": null,
+      "date": null,
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1777446268729-152406-11338834471-TK-200%EF%BC%8FTK-450+Manual%EF%BC%88NANLUX%EF%BC%89D+P00064-SM-003_D01+W.pdf",
+        "extension": "pdf",
+        "size": 8703842,
+        "sha256": "8548d0fd67f058c8d14c58b9f1199f3f74d90e49be41559ad30b9f859a6d4a44"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-280b.firmware",
+      "modelIds": [
+        "nanlux.tk-280b"
+      ],
+      "kind": "firmware",
+      "title": "TK-280B firmware",
+      "version": "1.05.01",
+      "date": "2023-11-29",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701138741783-296314-11338834480-TK_280B_V1.05.01.zip",
+        "extension": "zip",
+        "size": 578579,
+        "sha256": "edf48de6a91e8b9e5effdb63ecb5633494a1c2d6c999a39a13f77cb1192f74f1"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "nanlux.tk-450.firmware",
+      "modelIds": [
+        "nanlux.tk-450"
+      ],
+      "kind": "firmware",
+      "title": "TK-450 firmware",
+      "version": "0.04.08",
+      "date": "2023-11-29",
+      "file": {
+        "url": "https://cdn-aliyun.nanlux.com/release/1701138655196-621565-11338834480-TK_450_V0.04.08.zip",
+        "extension": "zip",
+        "size": 632620,
+        "sha256": "f37e6ad66ec3ea9d646f10c7d7dbd2080d30d3a76f72f928af05e85e8c735e36"
+      },
+      "page": "https://www.nanlux.com/service-product"
+    },
+    {
+      "id": "robe.esprite.manual",
+      "modelIds": [
+        "robe.esprite"
+      ],
+      "kind": "manual",
+      "title": "ESPRITE manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/esprite"
+    },
+    {
+      "id": "robe.firmware",
+      "modelIds": [
+        "robe.esprite",
+        "robe.forte",
+        "robe.iesprite",
+        "robe.iforte",
+        "robe.ledbeam-150",
+        "robe.ledbeam-350",
+        "robe.megapointe",
+        "robe.painte",
+        "robe.pointe",
+        "robe.spiider",
+        "robe.spikie",
+        "robe.t1-profile",
+        "robe.t2-profile",
+        "robe.tetra2"
+      ],
+      "kind": "firmware",
+      "title": "Robe software",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/robe-uploader"
+    },
+    {
+      "id": "robe.forte.manual",
+      "modelIds": [
+        "robe.forte"
+      ],
+      "kind": "manual",
+      "title": "FORTE manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/forte"
+    },
+    {
+      "id": "robe.iesprite.manual",
+      "modelIds": [
+        "robe.iesprite"
+      ],
+      "kind": "manual",
+      "title": "iESPRITE manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/iesprite"
+    },
+    {
+      "id": "robe.iforte.manual",
+      "modelIds": [
+        "robe.iforte"
+      ],
+      "kind": "manual",
+      "title": "iFORTE manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/iforte"
+    },
+    {
+      "id": "robe.ledbeam-150.manual",
+      "modelIds": [
+        "robe.ledbeam-150"
+      ],
+      "kind": "manual",
+      "title": "LEDBeam 150 manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/ledbeam-150"
+    },
+    {
+      "id": "robe.ledbeam-350.manual",
+      "modelIds": [
+        "robe.ledbeam-350"
+      ],
+      "kind": "manual",
+      "title": "LEDBeam 350 manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/ledbeam-350"
+    },
+    {
+      "id": "robe.megapointe.manual",
+      "modelIds": [
+        "robe.megapointe"
+      ],
+      "kind": "manual",
+      "title": "MegaPointe manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/megapointe"
+    },
+    {
+      "id": "robe.painte.manual",
+      "modelIds": [
+        "robe.painte"
+      ],
+      "kind": "manual",
+      "title": "PAINTE manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/painte"
+    },
+    {
+      "id": "robe.pointe.manual",
+      "modelIds": [
+        "robe.pointe"
+      ],
+      "kind": "manual",
+      "title": "Pointe manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/pointe"
+    },
+    {
+      "id": "robe.spiider.manual",
+      "modelIds": [
+        "robe.spiider"
+      ],
+      "kind": "manual",
+      "title": "Spiider manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/spiider"
+    },
+    {
+      "id": "robe.spikie.manual",
+      "modelIds": [
+        "robe.spikie"
+      ],
+      "kind": "manual",
+      "title": "Spikie manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/spikie"
+    },
+    {
+      "id": "robe.t1-profile.manual",
+      "modelIds": [
+        "robe.t1-profile"
+      ],
+      "kind": "manual",
+      "title": "T1 Profile manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/t1-profile"
+    },
+    {
+      "id": "robe.t2-profile.manual",
+      "modelIds": [
+        "robe.t2-profile"
+      ],
+      "kind": "manual",
+      "title": "T2 Profile manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/t2-profile"
+    },
+    {
+      "id": "robe.tetra2.manual",
+      "modelIds": [
+        "robe.tetra2"
+      ],
+      "kind": "manual",
+      "title": "Tetra2 manual and downloads",
+      "version": null,
+      "date": null,
+      "file": null,
+      "page": "https://www.robe.cz/tetra2"
+    }
+  ]
+}
