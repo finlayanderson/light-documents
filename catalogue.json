@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "makers": [
     {
       "manufacturerId": "astera",
@@ -9,7 +9,7 @@
         "text": "Lights update from the AsteraApp, over the air. There is no file to copy to a USB drive.",
         "page": "https://update.astera-led.com/firmwares/current/release_notes.html"
       },
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "cineo",
@@ -23,7 +23,7 @@
         "text": "Vortex: copy only the .sfb file to a FAT32 USB drive, insert it and power up; it installs by itself in 1 to 2 minutes. From CreamOS 3.0 it can also be updated from the light’s web page. Micro and SpaceX use Creamsource’s upgrade cable and utility.",
         "page": "https://knowledge.creamsource.com/updating-creamsource-firmware"
       },
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "etc",
@@ -32,12 +32,12 @@
         "text": "Series 3 takes the file from a USB drive, or from ETC’s UpdaterAtor over data. ETC says not to update fixtures with UpdaterAtor 7.0.0: it can erase their firmware.",
         "page": "https://support.etcconnect.com/ETC/Networking/UpdaterAtor/UpdaterAtor_7.0.0_Fixture_Update_Issue"
       },
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "fiilex",
       "page": "https://www.fiilex.com/products/index.php",
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "litegear",
@@ -46,7 +46,7 @@
         "text": "Updates go to the LiteDimmer Spectrum dimmer, not the LiteMat. The release notes describe updating from USB. Do not unplug the dimmer or the drive while it runs.",
         "page": "https://kinoflo.com/downloads/?download-type=firmware-software"
       },
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "litepanels",
@@ -55,7 +55,7 @@
         "text": "Put the .hex file on a FAT32 USB drive without renaming it, insert it in the Gemini, then Settings › FW Update.",
         "page": "https://help.litepanels.com/en/gemini-firmware-update-37407.html"
       },
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "nanlux",
@@ -64,7 +64,7 @@
         "text": "Unzip the file into the top folder of a USB drive. Insert it in the light and choose Firmware Update in the menu. Older models update when switched on with the drive inserted. The light’s manual has the steps.",
         "page": "https://www.nanlux.com/service-product"
       },
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-28"
     },
     {
       "manufacturerId": "robe",
